@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# CAMB run leftovers (the saved-params echo file written next to the dumps)
+*_params.ini.bak
+
+# Editor / OS
+.DS_Store
+*.swp
